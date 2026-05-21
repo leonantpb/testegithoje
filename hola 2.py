@@ -1,0 +1,20 @@
+from time import sleep
+import os
+
+while True:
+    os.system('clear')
+    print("Olá Git e Github!")
+    n = input("Digite um número: ")
+    if n.isdigit() and int(n) > 0:
+        n = int(n)
+        if n <= 50:
+            for i in range(0, n):
+                print("Eu adoro carregar livros. rsrs")
+                sleep(1)
+        else:
+            for i in range(0, n):
+                print("Eu adoro carregar livros. rsrs")
+                sleep(0.01)
+    else:
+        print("Você é um vacilão.")
+    n = input()

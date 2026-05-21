@@ -2,6 +2,7 @@ from time import sleep
 import os
 
 while True:
+    os.system('clear')
     print("Olá Git e Github!")
     n = input("Digite um número: ")
     if n.isdigit() and int(n) > 0:
@@ -17,4 +18,3 @@ while True:
     else:
         print("Você é um vacilão.")
     n = input()
-    os.system('clear')
